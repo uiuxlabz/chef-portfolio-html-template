@@ -4,6 +4,10 @@ Premium framework-free HTML template for the chef and fine-dining portfolio — 
 
 Built for a chef who cooks for eight at one oak board, writes the menu after the market walk, and serves what arrived that morning. The template carries that intimacy into every page: dark ink headers, warm cream surfaces, copper accents, and the plate-reveal — a circle clip that opens like a dish being set down.
 
+## 📸 Screenshot
+
+![Homepage Preview](screenshot.png)
+
 ## Pages
 
 | Page | File | Description |
